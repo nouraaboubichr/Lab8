@@ -143,15 +143,9 @@ docker compose down
 ```
 
 Le volume reste disponible. Pour le supprimer volontairement (efface son contenu), utiliser docker volume rm mon-volume lorsqu'aucun conteneur ne l'utilise.
+<img width="331" height="317" alt="image" src="https://github.com/user-attachments/assets/967f923e-dad3-46f0-b195-eb135cbcd0d1" />
+<img width="375" height="221" alt="image" src="https://github.com/user-attachments/assets/cac2f40b-0b8a-4598-a45a-4e8aaa7fc603" />
+<img width="362" height="287" alt="image" src="https://github.com/user-attachments/assets/90ff1745-0b4f-4da1-ae03-9e5d5cd102b0" />
 
-## 9. Vérification sans Docker
 
-Si Docker n'est pas encore installé, Python 3 peut servir la même page HTML pour vérifier le contenu (ce n'est ni Nginx ni un conteneur):
 
-```bash
-python -m http.server 8080 --bind 127.0.0.1 --directory site
-```
-
-Sur Windows, utiliser aussi `py -m http.server 8080 --bind 127.0.0.1 --directory site` si nécessaire.
-
-Ouvrir http://127.0.0.1:8080 et arrêter avec Ctrl+C. Docker et Nginx n'étaient pas disponibles dans l'environnement de préparation : les commandes Docker et le fonctionnement sous Nginx restent à vérifier sur une machine équipée.
